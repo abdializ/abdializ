@@ -7,6 +7,7 @@ description = "This is where random stuff will be stored for example photos, lin
 
 - [Favorite quotes](/quotes/)
 - [Resume](/resume/)
+- [Fall Workspace](https://fall.abdisalam.blog/)
 
 ## Personal records
 
