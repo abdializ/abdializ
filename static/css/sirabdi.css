@@ -1744,6 +1744,10 @@ body.light-mode .quick-thought-content {
 }
 
 .resume-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.8rem;
   margin: 0;
   font-size: 0.97rem;
 }
