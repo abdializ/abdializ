@@ -7,7 +7,7 @@ tags = ['Don Abdisalam']
 
 ## Abdisalam Sharif Ali
 
-![abdi](/images/cam.png)
+![abdi](/images/about-abdi.jpg)
 
 
 Well... Welcome! 
