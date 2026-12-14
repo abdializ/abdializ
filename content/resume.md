@@ -2,7 +2,7 @@
 title = "Resume"
 description = "My current education, experience, leadership, technical skills, and selected projects."
 date = 2026-08-15T10:00:00-05:00
-lastmod = 2026-09-15T00:20:00-05:00
+lastmod = 2026-12-14T01:34:42-06:00
 draft = false
 +++
 
@@ -31,7 +31,7 @@ draft = false
   <div class="resume-entry">
     <div class="resume-entry-head">
       <span class="resume-entry-title">Prairie View A&amp;M University (PVAMU)</span>
-      <span class="resume-entry-meta">B.S. in Management Information Systems (Expected May 2028)</span>
+      <span class="resume-entry-meta">B.A. in Management Information Systems (Expected May 2028)</span>
     </div>
   </div>
   <div class="resume-entry">
@@ -45,8 +45,8 @@ draft = false
 <section class="resume-section" id="resume-skills">
   <h3 class="resume-section-title">Technical Skills</h3>
   <ul class="resume-skill-list">
-    <li><strong>Languages &amp; Frameworks:</strong> Python, JavaScript, TypeScript, React, C++, HTML5/CSS3, PyTorch, TensorFlow, RESTful APIs, Node.js</li>
-    <li><strong>Developer Tools &amp; Technologies:</strong> Git, GitHub, Vercel, Firebase, MongoDB, AWS/GCP (Foundational), CI/CD Pipelines, Adobe Lightroom, MS Excel</li>
+    <li><strong>Product Management &amp; Core Competencies:</strong> Data Product Management, Product Requirements (PRDs), User Stories, Roadmap Strategy, Wireframing &amp; Prototyping, A/B Testing, Feature Prioritization, Agile/Scrum</li>
+    <li><strong>Data, Cloud &amp; Analytics Tools:</strong> Data Analysis, SQL, Python, MS Excel, Google Cloud/AWS, Cloudflare, Firebase, RESTful APIs, Git/GitHub, Tableau/PowerBI, Figma</li>
     <li><strong>Spoken Languages:</strong> Somali (Native), English (Full Professional Proficiency), Arabic (Proficient), French (Proficient)</li>
   </ul>
 </section>
@@ -56,25 +56,25 @@ draft = false
 
   <div class="resume-entry">
     <div class="resume-entry-head">
-      <span class="resume-entry-title">Verithia Research Group - Founder &amp; Lead Researcher</span>
-      <span class="resume-entry-date">Winter 2023 - Summer 2025</span>
+      <span class="resume-entry-title">Cengage Group - Marketing Intern</span>
+      <span class="resume-entry-date">January 2025 - Present</span>
     </div>
     <ul class="resume-bullets">
-      <li>Founded an AI/LLM research initiative dedicated to creating accessible, low-bandwidth, and offline educational tech models for resource-scarce communities.</li>
-      <li>Architected lightweight neural network pipelines optimized for low-resource hardware, enabling local inference in off-grid environments.</li>
-      <li>Managed end-to-end strategy, team leadership, and data science principles to support scalable tech deployments.</li>
+      <li>Collaborate with cross-functional stakeholders—including engineering, product marketing, and faculty—to define product requirements and align data-driven digital tool adoption strategies (MindTap/WebAssign) for millions of global learners.</li>
+      <li>Gather, synthesize, and analyze complex user data and product analytics to deliver actionable market intelligence reports and data-backed product feature recommendations to executive leadership.</li>
+      <li>Collaborate with academic department heads and campus student organizations to plan and execute strategic promotional campaigns, workshops, and brand awareness events.</li>
     </ul>
   </div>
 
   <div class="resume-entry">
     <div class="resume-entry-head">
-      <span class="resume-entry-title">Cengage Group - Marketing Intern</span>
-      <span class="resume-entry-date">January 2025 - Present</span>
+      <span class="resume-entry-title">Verithia Research Group - Founder &amp; Lead Researcher</span>
+      <span class="resume-entry-date">Winter 2023 - Summer 2025</span>
     </div>
     <ul class="resume-bullets">
-      <li>Drive corporate growth and digital tool adoption (MindTap/WebAssign) across campus via targeted peer marketing, presentations, and faculty partnerships.</li>
-      <li>Gather and analyze student user feedback to deliver market intelligence reports to leadership for product optimization.</li>
-      <li>Collaborated with academic department heads and campus organizations to execute strategic promotional campaigns and workshops.</li>
+      <li>Defined end-to-end data product vision, PRDs, and feature roadmaps for an AI/LLM initiative, translating user needs into technical requirements for AI-driven educational technology models.</li>
+      <li>Designed low-fidelity prototypes and wireframes to validate AI pipeline architecture on cloud platforms (AWS/GCP), optimizing deployment across resource-constrained environments.</li>
+      <li>Led cross-functional strategy, brand messaging, and user-centric deployments to maximize community adoption and engagement.</li>
     </ul>
   </div>
 
@@ -84,8 +84,8 @@ draft = false
       <span class="resume-entry-date">April 2025 - Present</span>
     </div>
     <ul class="resume-bullets">
-      <li>Optimize front-desk intake and student triaging across a 13,000+ student campus, reducing wait times through streamlined verification systems.</li>
-      <li>Assist students with transfer pathways, degree auditing, and moderate virtual Q&amp;A sessions via Zoom/Webex.</li>
+      <li>Streamlined student triaging and communications across a 13,000+ student campus, optimizing customer service processes and reducing wait times.</li>
+      <li>Moderate virtual Q&amp;A sessions and webinars via Zoom/Webex to engage target audiences and provide clear guidance on academic pathways.</li>
       <li>Maintained high accuracy in student academic record management, audit tracking, and multi-departmental workflow coordination.</li>
     </ul>
   </div>
@@ -96,8 +96,8 @@ draft = false
       <span class="resume-entry-date">Summer 2023 - Present</span>
     </div>
     <ul class="resume-bullets">
-      <li>Design, build, and deploy custom modern web applications for small businesses and private clients using modern frameworks.</li>
-      <li>Engineer responsive UI components and integrate backend APIs, database schemas, and hosting platforms to meet targeted client requirements.</li>
+      <li>Deliver user-centric web designs and custom digital products for small business clients, driving brand presentation and digital engagement.</li>
+      <li>Manage client relationships, gather feature requirements, and translate business objectives into high-converting, responsive interactive platforms.</li>
     </ul>
   </div>
 </section>
@@ -111,9 +111,9 @@ draft = false
       <span class="resume-entry-date">November 2021 - Present</span>
     </div>
     <ul class="resume-bullets">
-      <li>Co-founded a non-profit launching 3 learning centers in East Africa to deliver core STEM education to vulnerable youth.</li>
-      <li>Expanded U.S. community programming, spearheading foundational math, science, and ESL integration tracks for immigrants.</li>
-      <li>Oversee operational planning, volunteer coordination, resource distribution, and outreach strategies across regional hubs.</li>
+      <li>Spearheaded multi-channel community outreach strategies and promotional campaigns, successfully launching 3 learning centers in East Africa.</li>
+      <li>Accelerated U.S. brand growth and volunteer engagement by designing foundational educational integration tracks for immigrant communities.</li>
+      <li>Direct operational strategy, cross-functional team leadership, and stakeholder communications across regional hubs to expand brand impact.</li>
     </ul>
   </div>
 
@@ -139,7 +139,7 @@ draft = false
     </div>
     <div class="resume-entry-submeta">React, TypeScript, Firebase, MongoDB, REST APIs</div>
     <ul class="resume-bullets">
-      <li>Architected a scalable full-stack web application featuring real-time user interaction, live presence, and customized data-fetching logic (<a href="https://journa.abdisalam.blog">journa.abdisalam.blog</a>).</li>
+      <li>Managed product development lifecycle for a web application (<a href="https://journa.abdisalam.blog">journa.abdisalam.blog</a>); created user stories, defined API integration specs, and configured Firebase/MongoDB data tracking to monitor feature engagement.</li>
       <li>Implemented secure database queries, custom analytics tracking, and responsive frontend views to enhance application performance.</li>
     </ul>
   </div>
@@ -151,8 +151,21 @@ draft = false
     </div>
     <div class="resume-entry-submeta">PyTorch, TensorFlow, Python</div>
     <ul class="resume-bullets">
-      <li>Developed a machine learning prototype for terminal-controlled smart home automation and intelligent light management.</li>
+      <li>Spearheaded prototyping and data analysis for an AI smart home model using PyTorch and Python, managing key milestone deliverables and technical documentation.</li>
       <li>Trained predictive model components using PyTorch and Python CLI interfaces to execute hardware control sequences efficiently.</li>
+    </ul>
+  </div>
+
+  <div class="resume-entry">
+    <div class="resume-entry-head">
+      <span class="resume-entry-title">Slate — Native macOS Web Browser</span>
+      <span class="resume-entry-date">Creator &amp; Lead Engineer</span>
+    </div>
+    <div class="resume-entry-submeta">Objective-C++, C++, Swift, AppKit, WebKit, CMake · <a href="https://github.com/abdializ/Slate" target="_blank" rel="noopener">github.com/abdializ/Slate</a></div>
+    <ul class="resume-bullets">
+      <li>Engineered a native, lightweight macOS browser using AppKit, WebKit, C++, and Swift, delivering 120 Hz ProMotion rendering and minimal idle CPU/memory footprint across active tabs.</li>
+      <li>Built a tab lifecycle and memory engine featuring pre-warmed WKWebView pooling, lazy background tab creation, and idle tab unloading guarded by DOM protection safety contracts.</li>
+      <li>Implemented native privacy features, WKContentRuleList ad-blocking, live-stream ad shields, isolated network requests, and per-tab audio muting.</li>
     </ul>
   </div>
 </section>
