@@ -59,7 +59,7 @@ img {
   height: auto;
   display: block;
   margin: 0 auto;
-  border-radius: 50px;
+  border-radius: 12px;
 }
 
 .xyz {
@@ -1744,6 +1744,10 @@ body.light-mode .quick-thought-content {
 }
 
 .resume-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.8rem;
   margin: 0;
   font-size: 0.97rem;
 }
