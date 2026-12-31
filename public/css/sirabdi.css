@@ -2183,11 +2183,15 @@ body.light-mode .post-header {
   border-bottom-color: rgba(0, 68, 204, 0.4);
 }
 
-.post-title {
+.post-title,
+.january-letter {
   font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+.post-title {
   margin-bottom: 1rem;
   color: #928585;
-  line-height: 1.2;
 }
 
 body.light-mode .post-title {
@@ -2196,6 +2200,232 @@ body.light-mode .post-title {
 
 .post-content {
   margin-bottom: 3rem;
+}
+
+/* Long-form essays with a section guide */
+.guided-post {
+  overflow: visible;
+  --guide-rule: color-mix(in srgb, currentColor 25%, transparent);
+}
+
+.guided-post .post-title {
+  text-wrap: balance;
+}
+
+.post-author {
+  white-space: nowrap;
+}
+
+@media (min-width: 64rem) {
+  .guided-post {
+    /* Keep the text centered until the guide needs space in the left margin. */
+    margin-left: max(14.25rem, (100% - 90ch) / 2);
+  }
+}
+
+.guided-content {
+  display: grid;
+  grid-template-columns: 12.5rem minmax(0, 1fr);
+  gap: 3rem;
+  margin-left: -15.5rem;
+}
+
+.section-guide {
+  position: sticky;
+  top: 3rem;
+  align-self: start;
+  max-height: calc(100vh - 6rem);
+  overflow-y: auto;
+}
+
+.section-guide button {
+  display: none;
+}
+
+.guide-label,
+.section-guide button,
+.essay-text h2 {
+  font: 600 0.75rem/1.5 system-ui, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.section-guide ul {
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.section-guide #TableOfContents li::before {
+  content: none;
+}
+
+.section-guide #TableOfContents li:hover {
+  transform: none;
+}
+
+.section-guide a {
+  display: block;
+  border-left: 1px solid var(--guide-rule);
+  padding: 0.55rem 0 0.55rem 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+body.light-mode .section-guide a {
+  color: #0a1f44;
+}
+
+.section-guide a:is([aria-current], :hover, :focus-visible) {
+  color: var(--link-color) !important;
+  box-shadow: inset 2px 0 var(--link-color);
+  text-decoration: none;
+}
+
+.essay-text {
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.essay-text > :first-child {
+  margin-top: 0;
+}
+
+.essay-text h2 {
+  margin: 3.5rem 0 1.25rem;
+  scroll-margin-top: 5rem;
+  text-wrap: balance;
+}
+
+.essay-text blockquote {
+  border-left: 2px solid var(--link-color);
+  padding: 0 0 0 1.25rem;
+  margin: 1.5rem 0 2rem;
+  font-weight: normal;
+  font-style: italic;
+}
+
+.essay-text blockquote p {
+  margin: 0;
+}
+
+.essay-text cite {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  font-style: normal;
+}
+
+.january-letter {
+  text-wrap: pretty;
+  border-bottom: 1px solid var(--guide-rule);
+  margin-bottom: 2.5rem;
+}
+
+.january-letter > p:first-child {
+  margin-top: 0;
+}
+
+.closing-prayer {
+  margin-top: 3rem;
+  text-align: center;
+  font-style: italic;
+}
+
+.closing-prayer [lang="ar"] {
+  margin-bottom: 0;
+  font: normal 1.7rem/1.6 serif;
+}
+
+.closing-prayer p + p {
+  margin-top: 0.25rem;
+}
+
+@media (width < 64rem) {
+  .guided-content {
+    display: block;
+    margin-left: 0;
+  }
+
+  .guided-post .post-header {
+    margin-bottom: 0;
+  }
+
+  .section-guide {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    margin-bottom: 1.75rem;
+    background: var(--background-color);
+    border-bottom: 1px solid var(--guide-rule);
+  }
+
+  .section-guide.is-ready {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+
+  .section-guide.is-ready .guide-label,
+  .section-guide.is-ready button[aria-expanded="false"] + nav {
+    display: none;
+  }
+
+  .section-guide.is-ready button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0.9rem 0;
+    border: 0;
+    color: inherit;
+    background: none;
+    cursor: pointer;
+  }
+
+  .section-guide button::after {
+    content: "";
+    width: 0.55rem;
+    height: 0.55rem;
+    border: solid currentColor;
+    border-width: 0 1px 1px 0;
+    transform: rotate(45deg);
+    margin-right: 0.25rem;
+  }
+
+  .section-guide button[aria-expanded="true"]::after {
+    transform: rotate(225deg);
+  }
+
+  .section-guide.is-ready nav {
+    position: absolute;
+    width: 100%;
+    max-height: 70vh;
+    overflow-y: auto;
+    padding-bottom: 1rem;
+    background: inherit;
+    border-bottom: inherit;
+  }
+
+  .section-guide a {
+    padding-block: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .guided-post {
+    padding: 0 0.25rem;
+    margin-top: 1rem;
+  }
+
+  .guided-post .post-nav {
+    margin-bottom: 1.25rem;
+  }
+
+  .guided-post .post-header {
+    padding-bottom: 1rem;
+  }
 }
 
 /* Favorite quotes — body sized for comfortable reading */
@@ -2409,7 +2639,8 @@ body.light-mode .no-posts {
     font-size: 2rem;
   }
   
-  .post-title {
+  .post-title,
+  .january-letter {
     font-size: 1.5rem;
   }
   

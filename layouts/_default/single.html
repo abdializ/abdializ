@@ -1,5 +1,5 @@
 {{ define "main" }}
-<div class="container" role="main">
+<div class="container{{ if .Params.sectionGuide }} guided-post{{ end }}" role="main">
   <!-- Back to Blog Link - Only show for blog posts -->
   {{ if eq .Section "blog" }}
   <nav class="post-nav">
@@ -19,9 +19,13 @@
       {{ $readingTime = 1 }}
       {{ end }}
       <div class="post-meta">
-        <time class="post-date" datetime="{{ .Date.Format " 2006-01-02" }}">
+        <time class="post-date" datetime="{{ .Date.Format "2006-01-02" }}">
           {{ .Date.Format "January 2, 2006" }}
         </time>
+        {{ with .Params.author }}
+        <span class="meta-separator">·</span>
+        <span class="post-author">{{ . }}</span>
+        {{ else }}
         <span class="meta-separator">•</span>
         <span class="reading-time">{{ $readingTime }} min read</span>
         <span class="meta-separator">•</span>
@@ -30,10 +34,11 @@
         <span class="meta-separator">•</span>
         <span class="updated-date">Updated {{ .Lastmod.Format "Jan 2, 2006" }}</span>
         {{ end }}
+        {{ end }}
       </div>
       {{ end }}
 
-      {{ if .Params.description }}
+      {{ if and .Params.description (not .Params.sectionGuide) }}
       <p class="post-description">{{ if .Params.descriptionHTML }}{{ .Params.description | safeHTML }}{{ else }}{{ .Params.description }}{{ end }}</p>
       {{ end }}
     </header>
@@ -73,6 +78,15 @@
           </div>
         </aside>
       </div>
+    </div>
+    {{ else if .Params.sectionGuide }}
+    <div class="post-content guided-content">
+      <aside class="section-guide" aria-label="Essay sections">
+        <span class="guide-label">In this essay</span>
+        <button type="button" aria-expanded="false" aria-controls="TableOfContents">In this essay</button>
+        {{ .TableOfContents }}
+      </aside>
+      <div class="essay-text">{{ .Content }}</div>
     </div>
     {{ else }}
     <div class="post-content">

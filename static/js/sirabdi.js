@@ -15,6 +15,43 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 document.addEventListener('DOMContentLoaded', function () {
+    const guide = document.querySelector('.section-guide');
+    if (!guide) return;
+
+    const toggle = guide.querySelector('button');
+    const links = Array.from(guide.querySelectorAll('a[href^="#"]'));
+    const headings = links.map(link => document.getElementById(decodeURIComponent(link.hash.slice(1))));
+    let current;
+
+    function updateSection() {
+        const marker = Math.max(96, window.innerHeight * 0.2);
+        const index = headings.findLastIndex(heading => heading && heading.getBoundingClientRect().top <= marker);
+        if (current === links[index]) return;
+        current?.removeAttribute('aria-current');
+        current = links[index];
+        current?.setAttribute('aria-current', 'location');
+    }
+
+    guide.classList.add('is-ready');
+    toggle.addEventListener('click', () => {
+        toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+    });
+    document.addEventListener('click', event => {
+        if (!toggle.contains(event.target)) toggle.setAttribute('aria-expanded', 'false');
+    });
+    guide.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.focus();
+        }
+    });
+
+    updateSection();
+    window.addEventListener('scroll', updateSection, { passive: true });
+    window.addEventListener('resize', updateSection);
+});
+
+document.addEventListener('DOMContentLoaded', function () {
     const booksRail = document.querySelector('.books-right-rail');
     const booksTrigger = document.querySelector('.books-rail-mobile-trigger');
     const booksNavLinks = document.querySelectorAll('.books-rail-nav a');

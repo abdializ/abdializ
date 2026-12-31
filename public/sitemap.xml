@@ -2,22 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.abdisalam.blog/blog/</loc>
+    <lastmod>2026-12-31T00:00:00-06:00</lastmod>
+  </url><url>
     <loc>https://www.abdisalam.blog/</loc>
-    <lastmod>2026-08-15T10:00:00-05:00</lastmod>
+    <lastmod>2026-12-31T00:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.abdisalam.blog/tags/personal/</loc>
+    <lastmod>2026-12-31T00:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.abdisalam.blog/tags/self-reflection/</loc>
+    <lastmod>2026-12-31T00:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.abdisalam.blog/tags/</loc>
+    <lastmod>2026-12-31T00:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.abdisalam.blog/blog/what-id-tell-my-january-self/</loc>
+    <lastmod>2026-12-31T00:00:00-06:00</lastmod>
   </url><url>
     <loc>https://www.abdisalam.blog/resume/</loc>
-    <lastmod>2026-08-15T10:00:00-05:00</lastmod>
-  </url><url>
-    <loc>https://www.abdisalam.blog/blog/</loc>
-    <lastmod>2026-05-01T12:00:00-06:00</lastmod>
+    <lastmod>2026-12-14T01:34:42-06:00</lastmod>
   </url><url>
     <loc>https://www.abdisalam.blog/tags/free-writing/</loc>
     <lastmod>2026-05-01T12:00:00-06:00</lastmod>
   </url><url>
     <loc>https://www.abdisalam.blog/blog/whynow/</loc>
-    <lastmod>2026-05-01T12:00:00-06:00</lastmod>
-  </url><url>
-    <loc>https://www.abdisalam.blog/tags/</loc>
     <lastmod>2026-05-01T12:00:00-06:00</lastmod>
   </url><url>
     <loc>https://www.abdisalam.blog/tags/gmail/</loc>
@@ -47,9 +56,6 @@
     <loc>https://www.abdisalam.blog/blog/desire-nature-pt2/</loc>
     <lastmod>2025-04-03T12:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.abdisalam.blog/tags/self-reflection/</loc>
-    <lastmod>2025-04-03T12:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://www.abdisalam.blog/blog/desire-evil/</loc>
     <lastmod>2025-03-14T12:00:00+00:00</lastmod>
   </url><url>
@@ -60,9 +66,6 @@
     <lastmod>2025-03-14T00:50:53-05:00</lastmod>
   </url><url>
     <loc>https://www.abdisalam.blog/blog/2025-checklist/</loc>
-    <lastmod>2024-12-30T12:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.abdisalam.blog/tags/personal/</loc>
     <lastmod>2024-12-30T12:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.abdisalam.blog/blog/reflection/</loc>
