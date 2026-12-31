@@ -38,7 +38,7 @@
       </div>
       {{ end }}
 
-      {{ if and .Params.description (not .Params.sectionGuide) }}
+      {{ if .Params.description }}
       <p class="post-description">{{ if .Params.descriptionHTML }}{{ .Params.description | safeHTML }}{{ else }}{{ .Params.description }}{{ end }}</p>
       {{ end }}
     </header>
