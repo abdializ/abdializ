@@ -15,134 +15,49 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 document.addEventListener('DOMContentLoaded', function () {
-    const guide = document.querySelector('.section-guide');
-    if (!guide) return;
+    const rail = document.querySelector('.books-right-rail');
+    if (!rail) return;
 
-    const toggle = guide.querySelector('button');
-    const links = Array.from(guide.querySelectorAll('a[href^="#"]'));
+    const toggle = rail.querySelector('.books-rail-mobile-trigger');
+    const close = rail.querySelector('.books-rail-close');
+    const links = Array.from(rail.querySelectorAll('.books-rail-nav a'));
     const headings = links.map(link => document.getElementById(decodeURIComponent(link.hash.slice(1))));
     let current;
 
     function updateSection() {
-        const marker = Math.max(96, window.innerHeight * 0.2);
+        const marker = Math.max(120, window.innerHeight * 0.2);
         const index = headings.findLastIndex(heading => heading && heading.getBoundingClientRect().top <= marker);
         if (current === links[index]) return;
         current?.removeAttribute('aria-current');
+        current?.classList.remove('is-active');
         current = links[index];
         current?.setAttribute('aria-current', 'location');
+        current?.classList.add('is-active');
     }
 
-    guide.classList.add('is-ready');
+    function setOpen(open) {
+        rail.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+    }
+
     toggle.addEventListener('click', () => {
-        toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+        setOpen(true);
+        (current || links[0] || close).focus({ preventScroll: true });
+    });
+    close.addEventListener('click', () => {
+        setOpen(false);
+        toggle.focus({ preventScroll: true });
+    });
+    rail.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && rail.classList.contains('is-open')) close.click();
     });
     document.addEventListener('click', event => {
-        if (!toggle.contains(event.target)) toggle.setAttribute('aria-expanded', 'false');
-    });
-    guide.addEventListener('keydown', event => {
-        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-            toggle.setAttribute('aria-expanded', 'false');
-            toggle.focus();
-        }
+        if (!rail.contains(event.target) || event.target.closest('.books-rail-backdrop, a')) setOpen(false);
     });
 
     updateSection();
     window.addEventListener('scroll', updateSection, { passive: true });
     window.addEventListener('resize', updateSection);
-});
-
-document.addEventListener('DOMContentLoaded', function () {
-    const booksRail = document.querySelector('.books-right-rail');
-    const booksTrigger = document.querySelector('.books-rail-mobile-trigger');
-    const booksNavLinks = document.querySelectorAll('.books-rail-nav a');
-    const booksBackdrop = document.querySelector('.books-rail-backdrop');
-    const booksClose = document.querySelector('.books-rail-close');
-
-    if (!booksRail || !booksTrigger) return;
-
-    const sectionIds = ['fiction', 'non-fiction', 'philosophy--idea-heavy-reading'];
-
-    const setOpenState = (isOpen) => {
-        booksRail.classList.toggle('is-open', isOpen);
-        booksTrigger.setAttribute('aria-expanded', String(isOpen));
-    };
-
-    const clearActive = () => {
-        booksNavLinks.forEach((a) => a.classList.remove('is-active'));
-    };
-
-    const setActiveById = (id) => {
-        if (!id) return;
-        clearActive();
-        const match = Array.from(booksNavLinks).find((a) => {
-            const href = a.getAttribute('href') || '';
-            return href === '#' + id;
-        });
-        if (match) match.classList.add('is-active');
-    };
-
-    booksTrigger.addEventListener('click', function (e) {
-        e.stopPropagation();
-        const isOpen = booksRail.classList.contains('is-open');
-        setOpenState(!isOpen);
-    });
-
-    if (booksBackdrop) {
-        booksBackdrop.addEventListener('click', function () {
-            setOpenState(false);
-        });
-    }
-
-    if (booksClose) {
-        booksClose.addEventListener('click', function (e) {
-            e.stopPropagation();
-            setOpenState(false);
-        });
-    }
-
-    booksNavLinks.forEach((link) => {
-        link.addEventListener('click', function () {
-            setOpenState(false);
-        });
-    });
-
-    document.addEventListener('click', function (event) {
-        if (!booksRail.contains(event.target)) {
-            setOpenState(false);
-        }
-    });
-
-    const headings = sectionIds
-        .map((id) => document.getElementById(id))
-        .filter((el) => el instanceof HTMLElement);
-
-    if (headings.length && booksNavLinks.length) {
-        const io = new IntersectionObserver(
-            (entries) => {
-                const visible = entries
-                    .filter((e) => e.isIntersecting && e.intersectionRatio > 0.12)
-                    .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-                if (visible[0] && visible[0].target.id) {
-                    setActiveById(visible[0].target.id);
-                }
-            },
-            {
-                root: null,
-                rootMargin: '-14% 0px -52% 0px',
-                threshold: [0, 0.08, 0.15, 0.25, 0.4, 0.6],
-            }
-        );
-        headings.forEach((h) => io.observe(h));
-    }
-
-    const syncActiveFromHash = () => {
-        const raw = (window.location.hash || '').replace(/^#/, '');
-        if (sectionIds.includes(raw)) {
-            setActiveById(raw);
-        }
-    };
-    syncActiveFromHash();
-    window.addEventListener('hashchange', syncActiveFromHash);
 });
 
 // New typing animation approach

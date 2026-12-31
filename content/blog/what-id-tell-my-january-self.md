@@ -5,7 +5,13 @@ author = "Abdisalam Sharif Ali"
 description = "2026 taught me that hard work was only half of the equation. The other half was never up to me."
 tags = ["Personal", "Self-Reflection"]
 draft = false
-sectionGuide = true
+
+[sectionGuide]
+on-the-affairs-of-the-heart = "The heart"
+on-the-illusion-of-control = "Control"
+on-unfamiliar-soil = "Unfamiliar soil"
+on-doing-too-much = "Doing too much"
+a-conversation-with-my-january-self = "My January self"
 +++
 
 I entered 2026 with a great deal of uncertainty. I had little idea of what the year had in store for me. I was particularly concerned about how I was going to continue financing my education, although I remained hopeful that somehow things would work themselves out.

@@ -37,7 +37,7 @@
 <link rel="icon" type="image/png" href="{{ "images/abdimain3.png" | relURL }}">
 
 <!-- Stylesheets -->
-<link rel="stylesheet" href="{{ "css/sirabdi.css" | relURL }}">
+<link rel="stylesheet" href="{{ "css/sirabdi.css" | relURL }}?v={{ substr (sha256 (readFile "static/css/sirabdi.css")) 0 12 }}">
 
 <!-- Additional Resources -->
 <!-- Uncomment and replace with your analytics or fonts if needed -->

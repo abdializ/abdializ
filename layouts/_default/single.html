@@ -51,43 +51,12 @@
           {{ .Content }}
         </div>
 
-        <aside class="books-right-rail" aria-label="Books page navigation">
-          <div class="books-rail-backdrop" aria-hidden="true"></div>
-          <div class="books-right-rail-inner">
-            <span class="books-rail-kicker">Bookshelf</span>
-            <div class="books-rail-mobile-stack">
-              <button
-                class="books-rail-mobile-trigger"
-                type="button"
-                aria-expanded="false"
-                aria-controls="books-rail-menu-panel"
-              >
-                Menu
-              </button>
-              <div class="books-rail-menu-panel" id="books-rail-menu-panel">
-                <nav class="books-rail-nav" id="books-rail-nav">
-                  <a href="#fiction" data-books-section="fiction">Fiction</a>
-                  <a href="#non-fiction" data-books-section="non-fiction">Non-fiction</a>
-                  <a href="#philosophy--idea-heavy-reading" data-books-section="philosophy--idea-heavy-reading">Ideas</a>
-                </nav>
-                <hr class="books-rail-divider" />
-                <button type="button" class="books-rail-close">Close</button>
-              </div>
-            </div>
-            <p class="books-rail-note">Gold marks longer writing. Double asterisks mark shorter notes.</p>
-          </div>
-        </aside>
+        {{ partial "reading-rail.html" . }}
       </div>
     </div>
     {{ else if .Params.sectionGuide }}
-    <div class="post-content guided-content">
-      <aside class="section-guide" aria-label="Essay sections">
-        <span class="guide-label">In this essay</span>
-        <button type="button" aria-expanded="false" aria-controls="TableOfContents">In this essay</button>
-        {{ .TableOfContents }}
-      </aside>
-      <div class="essay-text">{{ .Content }}</div>
-    </div>
+    <div class="post-content essay-text">{{ .Content }}</div>
+    {{ partial "reading-rail.html" . }}
     {{ else }}
     <div class="post-content">
       {{ .Content }}

@@ -2216,71 +2216,70 @@ body.light-mode .post-title {
   white-space: nowrap;
 }
 
-@media (min-width: 64rem) {
-  .guided-post {
-    /* Keep the text centered until the guide needs space in the left margin. */
-    margin-left: max(14.25rem, (100% - 90ch) / 2);
+/* Mirror the Books navigation outside the essay's reading column. */
+.section-guide {
+  position: static;
+  width: auto;
+  margin: 0;
+}
+
+.section-guide .books-rail-nav a {
+  font-size: 0.8125rem;
+}
+
+.section-guide .books-rail-nav a:is([aria-current], :hover, :focus-visible) {
+  color: var(--link-color) !important;
+  text-decoration: none;
+}
+
+@media (min-width: 1025px) {
+  .section-guide .books-right-rail-inner {
+    top: min(10.5rem, 18vh);
+    right: auto;
+    left: max(1rem, calc((100vw - 90ch) / 2 - 10rem));
+    width: 8.75rem;
+    max-height: 76vh;
+    overflow-y: auto;
+    align-items: flex-end;
+    padding: 0 1.1rem 0 0;
+  }
+
+  .section-guide .books-right-rail-inner::before {
+    left: auto;
+    right: 0;
+  }
+
+  .section-guide .books-rail-nav a {
+    text-align: right;
+    padding: 0 1rem 0 0;
+    line-height: 1.5;
+  }
+
+  .section-guide .books-rail-nav a::before {
+    left: auto;
+    right: 0;
+  }
+
+  .section-guide .books-rail-nav a:hover {
+    transform: translateX(-0.15rem);
   }
 }
 
-.guided-content {
-  display: grid;
-  grid-template-columns: 12.5rem minmax(0, 1fr);
-  gap: 3rem;
-  margin-left: -15.5rem;
-}
+@media (max-width: 1024px) {
+  .section-guide .books-rail-mobile-stack {
+    right: auto;
+    left: max(0.75rem, env(safe-area-inset-left, 0px));
+    align-items: flex-start;
+  }
 
-.section-guide {
-  position: sticky;
-  top: 3rem;
-  align-self: start;
-  max-height: calc(100vh - 6rem);
-  overflow-y: auto;
-}
-
-.section-guide button {
-  display: none;
-}
-
-.guide-label,
-.section-guide button,
-.essay-text h2 {
-  font: 600 0.75rem/1.5 system-ui, sans-serif;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.section-guide ul {
-  margin: 0.9rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.section-guide #TableOfContents li::before {
-  content: none;
-}
-
-.section-guide #TableOfContents li:hover {
-  transform: none;
-}
-
-.section-guide a {
-  display: block;
-  border-left: 1px solid var(--guide-rule);
-  padding: 0.55rem 0 0.55rem 0.9rem;
-  font-size: 0.95rem;
-  line-height: 1.35;
-  text-wrap: pretty;
-}
-
-body.light-mode .section-guide a {
-  color: #0a1f44;
-}
-
-.section-guide a:is([aria-current], :hover, :focus-visible) {
-  color: var(--link-color) !important;
-  box-shadow: inset 2px 0 var(--link-color);
-  text-decoration: none;
+  .section-guide .books-rail-menu-panel {
+    right: auto;
+    left: 0;
+    width: 10rem;
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
+    transform-origin: bottom left;
+  }
 }
 
 .essay-text {
@@ -2293,7 +2292,9 @@ body.light-mode .section-guide a {
 }
 
 .essay-text h2 {
-  margin: 3.5rem 0 1.25rem;
+  font: 500 0.6875rem/1.5 system-ui, sans-serif;
+  letter-spacing: 0.055em;
+  margin: 3rem 0 1rem;
   scroll-margin-top: 5rem;
   text-wrap: balance;
 }
@@ -2340,77 +2341,6 @@ body.light-mode .section-guide a {
 
 .closing-prayer p + p {
   margin-top: 0.25rem;
-}
-
-@media (width < 64rem) {
-  .guided-content {
-    display: block;
-    margin-left: 0;
-  }
-
-  .guided-post .post-header {
-    margin-bottom: 0;
-  }
-
-  .section-guide {
-    position: static;
-    max-height: none;
-    overflow: visible;
-    margin-bottom: 1.75rem;
-    background: var(--background-color);
-    border-bottom: 1px solid var(--guide-rule);
-  }
-
-  .section-guide.is-ready {
-    position: sticky;
-    top: 0;
-    z-index: 1;
-  }
-
-  .section-guide.is-ready .guide-label,
-  .section-guide.is-ready button[aria-expanded="false"] + nav {
-    display: none;
-  }
-
-  .section-guide.is-ready button {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    padding: 0.9rem 0;
-    border: 0;
-    color: inherit;
-    background: none;
-    cursor: pointer;
-  }
-
-  .section-guide button::after {
-    content: "";
-    width: 0.55rem;
-    height: 0.55rem;
-    border: solid currentColor;
-    border-width: 0 1px 1px 0;
-    transform: rotate(45deg);
-    margin-right: 0.25rem;
-  }
-
-  .section-guide button[aria-expanded="true"]::after {
-    transform: rotate(225deg);
-  }
-
-  .section-guide.is-ready nav {
-    position: absolute;
-    width: 100%;
-    max-height: 70vh;
-    overflow-y: auto;
-    padding-bottom: 1rem;
-    background: inherit;
-    border-bottom: inherit;
-  }
-
-  .section-guide a {
-    padding-block: 0.75rem;
-  }
 }
 
 @media (max-width: 480px) {
