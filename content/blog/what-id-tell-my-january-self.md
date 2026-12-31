@@ -2,7 +2,7 @@
 title = "What I’d Tell My January Self"
 date = 2026-12-31T00:00:00-06:00
 author = "Abdisalam Sharif Ali"
-description = "2026 taught me that hard work was only half of the equation. The other half was never up to me."
+description = "Abdi's 2026 Reflection Essay"
 tags = ["Personal", "Self-Reflection"]
 draft = false
 
