@@ -54,7 +54,7 @@ Sometimes you have to take a step back and look at your life from a bird's-eye v
 
 ## On unfamiliar soil
 
-This year, I received a full-ride scholarship and transferred to Prairie View A&M University. Funny enough, the very thing that had caused me the most anxiety in January became one of my greatest blessings a few months later.
+This year, I received a scholarship and transferred to Prairie View A&M University. Funny enough, the very thing that had caused me the most anxiety in January became one of my greatest blessings a few months later.
 
 Transitioning to a new university felt a little like uprooting a plant from its natural habitat and placing it in unfamiliar soil. You wonder whether its roots will take hold and how well it will adjust to its new surroundings.
 
