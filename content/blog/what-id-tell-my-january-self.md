@@ -32,15 +32,15 @@ You become familiar with someone's mannerisms, their humor, their ambitions, and
 
 I sometimes wonder how many people have contributed to the person I am today who will never get to meet that person.
 
-These experiences have made me increasingly conscious of the state of my heart. I don't think we give enough consideration to how much of our daily lives is governed by it. Our moods, our energy, our motivation, and even our perception of the world around us.
+These experiences have made me increasingly conscious of the state of my heart. I don't think we give enough consideration to how much of our daily lives is controlled by it. Our moods, our energy, our motivation, and even our perception of the world around us.
 
-It is fascinating how two days can be almost identical in circumstance, yet entirely different in experience, simply because of what occupies the heart.
+It is quite interesting how two days can be almost identical in circumstance, yet entirely different in experience, simply because of what occupies the heart.
 
-The human imagination is a remarkable thing. Give it the slightest indication of a possibility and it will construct an entire world around it. Conversations that have never taken place, circumstances that have never occurred, and a future that was never promised. One becomes so mesmerized by the beauty of what could be that one neglects the reality of what is.
+The human imagination is a remarkable thing. Give it the slightest indication of a possibility and it will build an entire world around it. Conversations that have never taken place, circumstances that have never happened, and a future that was never promised. One becomes so mesmerized by the beauty of what could be that one forgets the reality of what is.
 
 And when the two eventually part ways, one finds oneself mourning something one never possessed.
 
-I don't think the nafs needs to be subjected to such unnecessary turmoil. I've grown quite fond of the idea of leaving certain matters to Allah and allowing life to unfold in its own time.
+I don't think the nafs needs to be subjected to such unnecessary turmoil. I've grown quite fond of the idea of leaving some matters to Allah and allowing life to unfold in its own time.
 
 ## On the illusion of control
 
@@ -64,15 +64,13 @@ I think I've settled in quite well. In fact, one of the things I'm most proud of
 
 I stretched myself far too thin this year. Between school, work, personal projects, and the countless ideas that seemed to enter my mind on a weekly basis, I barely had the energy to give any of them the attention they deserved.
 
-There is a certain irony in being so ambitious that your ambitions begin to interfere with one another.
+There is a funny irony in being so ambitious that your ambitions begin to interfere with one another.
 
 Going into 2027, I'd like to exercise a little more restraint. I'm still quite young, something I conveniently seem to forget.
 
 ## A conversation with my January self
 
 <div class="january-letter">
-
-If I could sit across from myself at the beginning of this year, I would probably spend the first few minutes reassuring him that everything was going to be alright.
 
 Don't worry so much. Put your trust in Allah and be content with what He gives you. Remember what He tells us in Surah Al-Baqarah.
 
@@ -82,7 +80,7 @@ Don't worry so much. Put your trust in Allah and be content with what He gives y
 
 Be mindful of your heart. Some things are far easier to entertain than they are to dismiss.
 
-Appreciate the people you meet, but make no assumptions about the permanence of their presence. You will meet individuals whose company you will grow accustomed to, and whose absence you will eventually have to grow accustomed to as well.
+Appreciate the people you meet, but don't assume they'll always be around. You will meet individuals whose company you will grow accustomed to, and whose absence you will eventually have to grow accustomed to as well.
 
 And for goodness' sake, allow yourself to live a little. You're so concerned with who you're going to become that you occasionally forget to enjoy being who you are.
 
